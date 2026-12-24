@@ -26,7 +26,7 @@ const channelIcons: Record<string, ElementType> = {
 const channelIconStyle: Record<string, string> = {
   ubicacion: "bg-info-bg text-info",
   telefono:  "bg-success-bg text-success",
-  horario:   "bg-[#EEF2FF] text-[#4F46E5]",
+  horario:   "bg-info-bg text-info",
   correo:    "bg-danger-bg text-danger",
 };
 

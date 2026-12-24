@@ -5,6 +5,7 @@ import { clsx } from "clsx";
 import { useRouter } from "next/navigation";
 import { Mail, Phone, MessageCircle, ChevronRight, User, ExternalLink } from "lucide-react";
 import InapiContactCard from "@/components/ui/InapiContactCard";
+import ConsultaAppForm from "@/components/ui/ConsultaAppForm";
 import TopBar from "@/components/ui/TopBar";
 import CollapsibleCard from "@/components/ui/CollapsibleCard";
 import StatusBadge from "@/components/ui/StatusBadge";
@@ -158,6 +159,8 @@ export default function SoportePage() {
 
         <div className="px-6 space-y-6">
           <InapiContactCard />
+
+          <ConsultaAppForm />
 
           <div className={clsx("flex flex-col gap-3", phase2HiddenClass())}>
                 <CTAButton
