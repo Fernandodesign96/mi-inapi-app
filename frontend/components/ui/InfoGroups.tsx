@@ -5,7 +5,6 @@ export type InfoRowData = { label: string; value: string; mono?: boolean };
 const headerTone: Record<string, string> = {
   Expediente: "bg-info text-white",
   Situación: "bg-primary-dark text-white",
-  "Plazos y contacto": "bg-foreground text-background",
 };
 
 export function InfoGroups({

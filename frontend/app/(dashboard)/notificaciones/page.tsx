@@ -182,6 +182,12 @@ export default function NotificacionesPage() {
                                         "—",
                                       mono: true,
                                     },
+                                    {
+                                      label: "Fecha de presentación",
+                                      value:
+                                        solicitudVinculada?.fechaPresentacion ??
+                                        "—",
+                                    },
                                   ],
                                 },
                                 {
@@ -198,23 +204,6 @@ export default function NotificacionesPage() {
                                     {
                                       label: "Estado",
                                       value: estadoChip,
-                                    },
-                                    {
-                                      label: "Requerimiento",
-                                      value: detalleFuente.requerimiento,
-                                    },
-                                  ],
-                                },
-                                {
-                                  title: "Plazos y contacto",
-                                  rows: [
-                                    {
-                                      label: "Plazo límite",
-                                      value: detalleFuente.plazo,
-                                    },
-                                    {
-                                      label: "Contacto",
-                                      value: detalleFuente.contacto,
                                     },
                                   ],
                                 },

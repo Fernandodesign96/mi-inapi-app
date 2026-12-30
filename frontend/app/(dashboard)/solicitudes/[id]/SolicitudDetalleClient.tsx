@@ -120,6 +120,10 @@ export default function SolicitudDetalleClient({ solicitud }: { solicitud: Solic
                           label: "Representante",
                           value: solicitud.representante ?? "—",
                         },
+                        {
+                          label: "Fecha de presentación",
+                          value: solicitud.fechaPresentacion ?? "—",
+                        },
                       ],
                     },
                     {
@@ -133,55 +137,6 @@ export default function SolicitudDetalleClient({ solicitud }: { solicitud: Solic
                           label: "Estado",
                           value: estadoCiudadano(solicitud.estadoUnificado),
                         },
-                        ...(solicitud.notificacion?.requerimiento
-                          ? [
-                              {
-                                label: "Acción requerida",
-                                value: solicitud.notificacion.requerimiento,
-                              },
-                            ]
-                          : []),
-                      ],
-                    },
-                    {
-                      title: "Plazos y contacto",
-                      rows: [
-                        ...(solicitud.notificacion?.plazo
-                          ? [
-                              {
-                                label: "Plazo límite",
-                                value: solicitud.notificacion.plazo,
-                              },
-                            ]
-                          : []),
-                        ...(solicitud.estimacion
-                          ? [
-                              {
-                                label: "Estimación INAPI",
-                                value: solicitud.estimacion,
-                              },
-                            ]
-                          : []),
-                        ...(solicitud.notificacion?.contacto
-                          ? [
-                              {
-                                label: "Contacto",
-                                value: solicitud.notificacion.contacto,
-                              },
-                            ]
-                          : []),
-                        {
-                          label: "Fecha de presentación",
-                          value: solicitud.fechaPresentacion ?? "—",
-                        },
-                        ...(solicitud.accionRequeridaDetalle?.referencia
-                          ? [
-                              {
-                                label: "Referencia",
-                                value: solicitud.accionRequeridaDetalle.referencia,
-                              },
-                            ]
-                          : []),
                       ],
                     },
                   ]}
