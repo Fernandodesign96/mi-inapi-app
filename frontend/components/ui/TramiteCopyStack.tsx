@@ -49,14 +49,14 @@ export default function TramiteCopyStack({
         : Palette;
 
   const numeroBlock = showNumero ? (
-    <div className="flex flex-col gap-0.5 min-w-0 font-sans">
+    <div key="numero" className="flex flex-col gap-0.5 min-w-0 font-sans">
       <span className="text-label text-muted">{numero.label}</span>
       <span className="text-mono-lg text-foreground">{numero.value}</span>
     </div>
   ) : null;
 
   const estadoChip = (
-    <div className="flex flex-col gap-0.5 min-w-0 font-sans">
+    <div key="estado" className="flex flex-col gap-0.5 min-w-0 font-sans">
       <span className="text-label text-muted">Estado</span>
       <span
         className={clsx(
